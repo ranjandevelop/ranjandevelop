@@ -3,7 +3,7 @@
 
 **Full Stack Web Developer | Frontend Engineer | Software Engineer (Frontend) | React.js | Next.js | TypeScript**
 
-I'm a Frontend Engineer with **3.5+ years of professional experience** designing, developing, and maintaining scalable, production-ready web applications. I specialize in modern frontend development using React.js, Next.js, JavaScript, and TypeScript.
+I'm a  Software Engineer Engineer with **3.5+ years of professional experience** designing, developing, and maintaining scalable, production-ready web applications. I specialize in modern frontend development using React.js, Next.js, JavaScript, and TypeScript.
 
 I enjoy solving engineering problems, building maintainable application architectures, optimizing performance, and taking end-to-end ownership of products from requirements and technical planning to development and production deployment.
 

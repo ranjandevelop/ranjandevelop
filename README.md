@@ -69,23 +69,7 @@ Frontend Engineering, Software Engineering, Web Application Architecture, Fronte
 
 ---
 
-## Contact
-
-I'm always interested in connecting with developers, engineering leaders, recruiters, and teams building impactful products.
-
-**Currently open to opportunities:**
-
-- Frontend Developer
-- Frontend Engineer
-- Software Engineer (Frontend)
-- React.js Developer
-- Next.js Developer
-
-**Location:** Bangalore, India | Open to Remote & Hybrid Opportunities
-
-**Email:** ranjanprasad745@gmail.com
-
-[Portfolio](https://ranjanprasad.in) | [GitHub](https://github.com/ranjandevelop) | [LinkedIn](https://www.linkedin.com/) | [Email](mailto:ranjanprasad745@gmail.com)
+[Portfolio](https://ranjanprasad.in) | [GitHub](https://github.com/ranjandevelop) | [LinkedIn](https://www.linkedin.com/) 
 
 ---
 
